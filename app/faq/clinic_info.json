@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Where is the clinic located?",
+    "answer": "The clinic is at 123 Health Street, Pune."
+  },
+  {
+    "question": "What are the working hours?",
+    "answer": "We are open Monday to Saturday, 9:00 AM to 5:00 PM."
+  },
+  {
+    "question": "Is there parking available?",
+    "answer": "Yes — free on-site parking is available for patients."
+  },
+  {
+    "question": "How can I book an appointment?",
+    "answer": "You can book via our website, phone (+91-9876543210), or using the API."
+  }
+]
